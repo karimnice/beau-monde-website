@@ -4,7 +4,7 @@ import Layout from "../layouts/Layout.astro";
 import Button from "../components/Button.astro";
 import ContactDialog from "../components/ContactDialog.astro";
 
-import suite2Photo from "../assets/salon/suite-2.jpg";
+import suite4Photo from "../assets/salon/suite-4.jpg";
 import floorplan from "../assets/salon/floorplan.png";
 
 const included = [
@@ -22,7 +22,7 @@ const included = [
 
 <Layout
   title="Available Suites | Beau Monde Salon Suites"
-  description="Half of a double suite (Suite 2A) now leasing at Beau Monde Salon Suites in Holly Springs, NC — with a move-in incentive."
+  description="Half of a double suite (Suite 4A) now leasing at Beau Monde Salon Suites in Holly Springs, NC — with a move-in incentive."
   footerShowPhone
 >
   {/* Hero */}
@@ -81,12 +81,12 @@ const included = [
   {/* Suite cards */}
   <section class="mx-auto max-w-6xl px-6 py-16">
     <div class="mx-auto grid max-w-md gap-10">
-      {/* Suite 2A */}
+      {/* Suite 4A */}
       <article class="overflow-hidden rounded-lg bg-white shadow-sm ring-1 ring-gray-100">
         <div class="relative">
           <Image
-            src={suite2Photo}
-            alt="Suite 2 interior"
+            src={suite4Photo}
+            alt="Suite 4 interior"
             class="aspect-[4/5] w-full object-cover"
             widths={[600, 900, 1200]}
           />
@@ -97,11 +97,11 @@ const included = [
         </div>
         <div class="p-7">
           <h2 class="font-heading text-2xl font-bold text-charcoal">
-            Suite 2A &mdash; Single
+            Suite 4A &mdash; Single
           </h2>
           <p class="mt-1 text-sm text-muted">
-            Half of a double suite &mdash; Jess Szalai of MidoriFoxx is already
-            set up in the other half (Suite 2B).
+            Half of a double suite &mdash; Lilah Lebeau of Moss &amp; Mane is already
+            set up in the other half (Suite 4B).
           </p>
           <dl class="mt-5 space-y-2 border-t border-gray-100 pt-5 text-sm">
             <div class="flex justify-between">
@@ -120,7 +120,7 @@ const included = [
           <Button
             href="tel:+19195518406"
             class="mt-6 w-full text-center"
-            data-tour-trigger="Suite 2A"
+            data-tour-trigger="Suite 4A"
           >
             Schedule a Tour
           </Button>
@@ -177,17 +177,17 @@ const included = [
         class="block w-full"
         widths={[600, 900, 1200]}
       />
-      {/* Suite 2A marker — half of the Suite 2 footprint */}
+      {/* Suite 4A marker — half of the Suite 4 footprint */}
       <div
         class="pointer-events-none absolute rounded-md ring-[3px] ring-gold animate-pulse"
-        style="left: 12%; top: 46%; width: 21%; height: 8.5%;"
+        style="left: 13%; top: 16%; width: 21%; height: 8.5%;"
       ></div>
     </div>
 
     <div class="mt-8 flex flex-wrap items-center justify-center gap-6 text-sm">
       <span class="inline-flex items-center gap-2">
         <span class="h-3 w-3 rounded-sm ring-2 ring-gold"></span>
-        <span class="text-charcoal">Suite 2A &mdash; Available Now</span>
+        <span class="text-charcoal">Suite 4A &mdash; Available Now</span>
       </span>
     </div>
   </section>
@@ -199,7 +199,7 @@ const included = [
         Ready to Tour a Suite?
       </h2>
       <p class="mt-4 text-gray-300">
-        Reach out to walk through Suite 2A, or learn more about joining the Beau Monde family.
+        Reach out to walk through Suite 4A, or learn more about joining the Beau Monde family.
       </p>
       <div class="mt-8 flex flex-wrap justify-center gap-4">
         <Button href="tel:+19195518406" data-tour-trigger="general">Schedule a Tour</Button>
